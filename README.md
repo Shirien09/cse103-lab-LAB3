@@ -1,2 +1,4 @@
-# cse103-lab-LAB3
-lab work for lab 3 
+#My First Repository
+
+## Description
+CSE103 lab repositiory - LAB 3.
